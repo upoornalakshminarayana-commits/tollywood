@@ -3,9 +3,16 @@
 @tailwind utilities;
 
 @layer base {
-  body {
+  html, body {
     @apply bg-black text-white font-sans overflow-x-hidden;
     margin: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
   }
 }
 

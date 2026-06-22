@@ -68,9 +68,19 @@ const StorySection = ({ images, totalFrames, onComplete }) => {
     renderFrame(0);
 
     // ── Resize handler ─────────────────────────────────────────────────────
+    let lastWidth = window.innerWidth;
+    let lastHeight = window.innerHeight;
+
     const onResize = () => {
-      setSize();
-      renderFrame(state.frame);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      // Re-render only if width changes or height changes significantly (e.g., orientation change, not address bar toggle)
+      if (w !== lastWidth || Math.abs(h - lastHeight) > 80) {
+        lastWidth = w;
+        lastHeight = h;
+        setSize();
+        renderFrame(state.frame);
+      }
     };
     window.addEventListener('resize', onResize);
 

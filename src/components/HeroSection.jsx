@@ -24,16 +24,21 @@ const HeroSection = () => {
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.5, ease: "easeOut", delay: 0.5 }}
-        className="text-center z-10 px-4 mt-20"
+        className="text-center z-10 w-full max-w-[1400px] mx-auto flex flex-col items-center justify-center"
+        style={{ padding: 'clamp(1rem, 3vw, 4rem)' }}
       >
-        <h1 className="text-5xl md:text-8xl font-bold mb-6 tracking-tight drop-shadow-[0_0_15px_rgba(212,175,55,0.4)] bg-clip-text text-transparent bg-gradient-to-b from-white via-white to-gold-accent/80">
+        <h1 
+          className="font-bold mb-6 tracking-tight drop-shadow-[0_0_15px_rgba(212,175,55,0.4)] bg-clip-text text-transparent bg-gradient-to-b from-white via-white to-gold-accent/80"
+          style={{ fontSize: 'clamp(2rem, 8vw, 7rem)', lineHeight: '1.1' }}
+        >
           WELCOME TO<br />TFI WORLD
         </h1>
         <motion.p 
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.5, duration: 1.5 }}
-          className="text-lg md:text-2xl text-white/80 font-light tracking-wide max-w-3xl mx-auto drop-shadow-lg"
+          className="text-white/80 font-light tracking-wide max-w-3xl mx-auto drop-shadow-lg"
+          style={{ fontSize: 'clamp(0.9rem, 1.5vw, 1.2rem)' }}
         >
           From timeless classics to modern blockbusters, experience the journey of Telugu Cinema.
         </motion.p>

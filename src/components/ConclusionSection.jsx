@@ -79,22 +79,26 @@ const ConclusionSection = () => (
     </div>
 
     {/* ── Content ── */}
-    <div className="relative z-10 max-w-4xl mx-auto px-6 py-28 flex flex-col items-center text-center gap-14">
+    <div 
+      className="relative z-10 w-full max-w-[1400px] mx-auto flex flex-col items-center justify-center text-center gap-6 md:gap-14"
+      style={{ padding: 'clamp(1rem, 3vw, 4rem)' }}
+    >
 
       {/* Opening ornament */}
       <FadeLine
         delay={0.1}
-        className="text-gold-accent/25 text-8xl font-serif leading-none select-none"
-        style={{ textShadow: '0 0 40px rgba(212,175,55,0.3)' }}
+        className="text-gold-accent/25 font-serif leading-none select-none"
+        style={{ textShadow: '0 0 40px rgba(212,175,55,0.3)', fontSize: 'clamp(3rem, 12vw, 8rem)' }}
       >
         ❝
       </FadeLine>
 
       {/* ── Main quote — 3 staggered lines ── */}
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-3 md:gap-5 w-full">
         <FadeLine
           delay={0.4}
-          className="text-3xl md:text-5xl lg:text-6xl font-light leading-snug tracking-wide text-white"
+          className="font-light leading-snug tracking-wide text-white"
+          style={{ fontSize: 'clamp(1rem, 3vw, 2.5rem)' }}
         >
           Cinema is where{' '}
           <span
@@ -108,7 +112,8 @@ const ConclusionSection = () => (
 
         <FadeLine
           delay={0.95}
-          className="text-3xl md:text-5xl lg:text-6xl font-light leading-snug tracking-wide text-white"
+          className="font-light leading-snug tracking-wide text-white"
+          style={{ fontSize: 'clamp(1rem, 3vw, 2.5rem)' }}
         >
           emotions become{' '}
           <span
@@ -121,7 +126,8 @@ const ConclusionSection = () => (
 
         <FadeLine
           delay={1.5}
-          className="text-3xl md:text-5xl lg:text-6xl font-light leading-snug tracking-wide text-white"
+          className="font-light leading-snug tracking-wide text-white"
+          style={{ fontSize: 'clamp(1rem, 3vw, 2.5rem)' }}
         >
           and stories{' '}
           <span
@@ -140,7 +146,8 @@ const ConclusionSection = () => (
       {/* ── Secondary quote ── */}
       <FadeLine
         delay={2.5}
-        className="text-xl md:text-2xl lg:text-3xl font-light italic tracking-widest text-white/55"
+        className="font-light italic tracking-widest text-white/55 w-full"
+        style={{ fontSize: 'clamp(1rem, 3vw, 2.5rem)' }}
       >
         Every frame captures a moment.{' '}
         <br className="hidden md:block" />
@@ -151,10 +158,11 @@ const ConclusionSection = () => (
       <GoldLine delay={3.2} />
 
       {/* ── Final thank-you ── */}
-      <div className="flex flex-col gap-4 items-center">
+      <div className="flex flex-col gap-3 md:gap-4 items-center w-full">
         <FadeLine
           delay={3.5}
-          className="text-2xl md:text-4xl lg:text-5xl font-semibold tracking-[0.14em] uppercase"
+          className="font-semibold tracking-[0.14em] uppercase"
+          style={{ fontSize: 'clamp(1.2rem, 5vw, 4rem)' }}
         >
           <span
             className="text-gold-accent"
@@ -167,7 +175,8 @@ const ConclusionSection = () => (
 
         <FadeLine
           delay={4.0}
-          className="text-2xl md:text-4xl lg:text-5xl font-semibold tracking-[0.14em] uppercase text-white"
+          className="font-semibold tracking-[0.14em] uppercase text-white"
+          style={{ fontSize: 'clamp(1.2rem, 5vw, 4rem)' }}
         >
           The World of Telugu Cinema
         </FadeLine>
@@ -175,7 +184,8 @@ const ConclusionSection = () => (
         {/* Subtext */}
         <FadeLine
           delay={4.6}
-          className="mt-5 text-sm md:text-base tracking-[0.28em] uppercase text-white/30 font-light"
+          className="mt-3 md:mt-5 tracking-[0.28em] uppercase text-white/30 font-light"
+          style={{ fontSize: 'clamp(0.8rem, 1.5vw, 1.2rem)' }}
         >
           A journey through dreams, passion, and unforgettable storytelling.
         </FadeLine>
